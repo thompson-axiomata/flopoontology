@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 625" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<!-- Thompson Axiomata LLC — Brent Alexander Thompson -->
+<title id="t">Flora Phenotype Ontology (FLOPO) architecture</title>
+<desc id="d">Phenotypes by plant part: Flower, Perianth, Inflorescence, Leaf, Shoot axis, Plant tissue, Other shoot parts, Other structures</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Flora Phenotype Ontology (FLOPO)</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Plant traits drawn from floras</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">27,352 classes · 12 properties</text>
+<g transform="translate(1648.0 36)"><path fill="#008881" d="M32 5 2 56.96 32 39.64Z"/><path fill="#0c2946" d="M32 5 62 56.96 32 39.64Z"/><path fill="#23617a" d="M2 56.96 62 56.96 32 39.64Z"/></g>
+<rect x="24" y="176.0" width="1710.0" height="335.0" rx="16" fill="#e2f3f1"/><rect x="24" y="176.0" width="6" height="335.0" rx="3" fill="#008881"/>
+<text x="46.0" y="210.0" font-size="18" fill="#008881" font-weight="700">Phenotypes by plant</text>
+<text x="46.0" y="233.0" font-size="18" fill="#008881" font-weight="700">part</text>
+<text x="46.0" y="256.0" font-size="13" fill="#4c5d69" font-weight="400">The part that shows the</text>
+<text x="46.0" y="274.0" font-size="13" fill="#4c5d69" font-weight="400">trait</text>
+<path d="M809.0 308.0L809.0 334.5Q809.0 343.5 800.0 343.5L452.0 343.5Q443.0 343.5 443.0 334.5L443.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<rect x="325.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Flower</text>
+<text x="549.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">3,032</text>
+<text x="337.0" y="250.0" font-size="13.5" fill="#19242d" >androecium phenotype</text>
+<text x="337.0" y="271.0" font-size="13.5" fill="#19242d" >gynoecium phenotype</text>
+<text x="337.0" y="292.0" font-size="13.5" fill="#19242d" >flower morphology</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Perianth</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2,176</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >corolla phenotype</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >calyx phenotype</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >perianth morphology</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Inflorescence</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2,739</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >spikelet phenotype</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >inflorescence bract phenotype</text>
+<text x="1069.0" y="292.0" font-size="13.5" fill="#19242d" >inflorescence axis phenotype</text>
+<rect x="1423.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Leaf</text>
+<text x="1647.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">3,624</text>
+<text x="1435.0" y="250.0" font-size="13.5" fill="#19242d" >vascular leaf phenotype</text>
+<text x="1435.0" y="271.0" font-size="13.5" fill="#19242d" >leaf morphology</text>
+<text x="1435.0" y="292.0" font-size="13.5" fill="#19242d" >leaf lamina phenotype</text>
+<rect x="325.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="402.0" font-size="15" fill="#fff" font-weight="700">Shoot axis</text>
+<text x="549.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2,463</text>
+<text x="337.0" y="433.0" font-size="13.5" fill="#19242d" >stem phenotype</text>
+<text x="337.0" y="454.0" font-size="13.5" fill="#19242d" >branch phenotype</text>
+<text x="337.0" y="475.0" font-size="13.5" fill="#19242d" >shoot apex phenotype</text>
+<rect x="691.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="402.0" font-size="15" fill="#fff" font-weight="700">Plant tissue</text>
+<text x="915.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4,485</text>
+<text x="703.0" y="433.0" font-size="13.5" fill="#19242d" >epidermis phenotype</text>
+<text x="703.0" y="454.0" font-size="13.5" fill="#19242d" >pericarp phenotype</text>
+<text x="703.0" y="475.0" font-size="13.5" fill="#19242d" >xylem phenotype</text>
+<rect x="1057.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="402.0" font-size="15" fill="#fff" font-weight="700">Other shoot parts</text>
+<text x="1281.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1,984</text>
+<text x="1069.0" y="433.0" font-size="13.5" fill="#19242d" >shoot system morphology</text>
+<text x="1069.0" y="454.0" font-size="13.5" fill="#19242d" >bud phenotype</text>
+<text x="1069.0" y="475.0" font-size="13.5" fill="#19242d" >bract phenotype</text>
+<rect x="1423.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="402.0" font-size="15" fill="#fff" font-weight="700">Other structures</text>
+<text x="1647.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4,987</text>
+<text x="1435.0" y="433.0" font-size="13.5" fill="#19242d" >seed phenotype</text>
+<text x="1435.0" y="454.0" font-size="13.5" fill="#19242d" >fruit phenotype</text>
+<text x="1435.0" y="475.0" font-size="13.5" fill="#19242d" >root system phenotype</text>
+<text x="46.0" y="549.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 545.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="549.0" font-size="13" fill="#4c5d69" >specializes</text>
+<text x="298.0" y="549.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 569.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="597.0" font-size="13" fill="#4c5d69" >Source: FLOPO, repository release</text>
+<text x="1712.0" y="597.0" font-size="13" fill="#4c5d69" text-anchor="end">Figure by Brent Alexander Thompson · Thompson Axiomata LLC · thompsonaxiomata.com/atlas</text>
+</svg>

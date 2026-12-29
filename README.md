@@ -1,8 +1,12 @@
-## Flora Phenotype Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Flora Phenotype Ontology · Independent study guide
 
 [Explore Flora Phenotype Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#flopo-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/flopo/) · [Publisher resource](https://obofoundry.org/ontology/flopo.html)
 
 2026-12-24 · FLOPO developers. The publisher’s light release: active phenotype classes and their hierarchy. [Publisher download](https://raw.githubusercontent.com/flora-phenotype-ontology/flopoontology/54f7ac7f02ea8f4ba5bcdcb343185357a02b1aea/ontology/flopo-light.owl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Flora Phenotype Ontology (FLOPO) architecture: phenotypes by plant part"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/flopoontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/flopoontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Flora Phenotype Ontology, 32 of its best-connected classes"></a></p>
 
