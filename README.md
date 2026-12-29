@@ -35,6 +35,8 @@ uv run --frozen python tools/classify_flopo_release.py
 uv run --frozen python -m flopo2.owl.light
 ```
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ### Automatic EQ review and trait annotations
 
 The global-flora candidate promotion workflow classifies candidates with ELK and then
