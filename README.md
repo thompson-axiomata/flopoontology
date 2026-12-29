@@ -1,3 +1,35 @@
+## Flora Phenotype Ontology · Independent study guide
+
+[Explore Flora Phenotype Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#flopo-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/flopo/) · [Publisher resource](https://obofoundry.org/ontology/flopo.html)
+
+2026-12-24 · FLOPO developers. The publisher’s light release: active phenotype classes and their hierarchy. [Publisher download](https://raw.githubusercontent.com/flora-phenotype-ontology/flopoontology/54f7ac7f02ea8f4ba5bcdcb343185357a02b1aea/ontology/flopo-light.owl)
+
+<p align="center"><a href="https://thompson-axiomata.github.io/flopoontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/flopoontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Flora Phenotype Ontology, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/flopoontology/) · 26,064 classes, 1 properties |
+| **Persistent IRI** | <http://purl.obolibrary.org/obo/flopo.owl> ([OBO PURL](https://obofoundry.org/id-policy)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/flopo> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/flopo/> |
+| **License** | [CC0 1.0](https://obofoundry.org/ontology/flopo.html) |
+
+Trace a trait described in a printed Flora to a shared phenotype class for flowering plants.
+
+```mermaid
+flowchart LR
+    A["Printed Flora"] -->|"describes"| B["Red petals"]
+    B -->|"classified as"| C["Petal color phenotype"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This Thompson Axiomata fork follows [flora-phenotype-ontology/flopoontology](https://github.com/flora-phenotype-ontology/flopoontology) at [`54f7ac7f02`](https://github.com/flora-phenotype-ontology/flopoontology/commit/54f7ac7f02ea8f4ba5bcdcb343185357a02b1aea). The diagram, documentation and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/flopoontology/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=flopoontology">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=flopoontology">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=flopoontology">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=flopoontology">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=flopoontology">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=flopoontology">Book a call</a></p>
+
+---
+
 Project to identify phenotypes occurring in flora files.
 
 There are three components:
